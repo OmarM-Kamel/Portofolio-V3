@@ -43,16 +43,22 @@ const Hero = () => {
     };
 
     return (
-        <section className="relative min-h-screen flex items-center overflow-hidden py-25 " id="home">
+        <section className="relative min-h-screen flex items-center overflow-hidden py-25" id="home">
 
-            <div className="container mx-auto px-6 max-w-6xl relative z-10">
+            <div className="w-full max-w-7xl mx-auto px-6 lg:px-8 relative z-10">                
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
                     {/* LEFT */}
                     <div className="flex flex-col items-start space-y-6">
 
                         {/* Badge */}
-                        <div className="inline-block animate-float lg:mx-0" data-aos="zoom-in" data-aos-delay="400">
+                        <div 
+                            className="inline-block animate-float lg:mx-0" 
+                            data-aos="zoom-in" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="100"
+                        >
                             <div className="relative group">
                                 <div className="absolute -inset-0.5 bg-gradient-to-r from-[#6366f1] to-[#a855f7] rounded-full blur opacity-30 group-hover:opacity-50 transition duration-1000"></div>
                                 <div className="relative px-3 sm:px-4 py-2 rounded-full bg-black/40 backdrop-blur-xl border border-white/10">
@@ -65,7 +71,13 @@ const Hero = () => {
                         </div>
 
                         {/* Title */}
-                        <div className="space-y-2" data-aos="fade-up" data-aos-delay="600">
+                        <div 
+                            className="space-y-2" 
+                            data-aos="fade-up" 
+                            data-aos-duration="1300" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="250"
+                        >
                             <h1 className="text-5xl sm:text-6xl md:text-6xl lg:text-6xl xl:text-7xl font-bold tracking-tight">
                                 <span className="relative inline-block">
                                     <span className="absolute -inset-2 bg-gradient-to-r from-[#6366f1] to-[#a855f7] blur-2xl opacity-20"></span>
@@ -84,20 +96,37 @@ const Hero = () => {
                         </div>
 
                         {/* Typing */}
-                        <div data-aos="fade-right" data-aos-delay="200"
-                            className="flex items-center gap-2 text-xl md:text-2xl text-gray-400">
+                        <div 
+                            data-aos="fade-right" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="400"
+                            className="flex items-center gap-2 text-xl md:text-2xl text-gray-400"
+                        >
                             <span className="bg-gradient-to-r from-[#6366f1] to-[#a855f7] bg-clip-text text-transparent font-semibold">I am a</span>
                             <span>{text}</span>
                             <span className="w-[3px] h-6 bg-gradient-to-t from-[#6366f1] to-[#a855f7] animate-blink"></span>
                         </div>
 
                         {/* Description */}
-                        <p data-aos="fade-right" data-aos-delay="300" className="text-gray-400 max-w-md">
+                        <p 
+                            data-aos="fade-right" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="550" 
+                            className="text-gray-400 max-w-md"
+                        >
                             Specializing in building exceptional digital experiences with modern technologies and AI.
                         </p>
 
                         {/* Tech Stack */}
-                        <div className="hidden sm:flex gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="400">
+                        <div 
+                            className="hidden sm:flex gap-3 flex-wrap" 
+                            data-aos="fade-up" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="700"
+                        >
                             {["React", "Javascript", "Node.js", "Tailwind"].map((tech, i) => (
                                 <span key={i} className="px-4 py-2 text-sm bg-white/5 border border-white/10 rounded-full backdrop-blur-6xl text-gray-400">
                                     {tech}
@@ -105,7 +134,13 @@ const Hero = () => {
                             ))}
                         </div>
 
-                        <div className="flex flex-nowrap gap-3 pt-4" data-aos="zoom-in" data-aos-delay="500">
+                        <div 
+                            className="flex flex-nowrap gap-3 pt-4" 
+                            data-aos="zoom-in" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="850"
+                        >
                             <a href="#contact" onClick={(e) => scrollToSection(e, "contact")}>
                                 <button className="group relative w-[160px] cursor-pointer">
                                     <div className="absolute -inset-0.5 bg-gradient-to-r from-[#4f52c9] to-[#8644c5] rounded-xl opacity-50 blur-md group-hover:opacity-90 transition-all duration-700"></div>
@@ -137,13 +172,24 @@ const Hero = () => {
                             </a>
                         </div>
 
-                        <div data-aos="fade-up" data-aos-delay="600">
+                        <div 
+                            data-aos="fade-up" 
+                            data-aos-duration="1200" 
+                            data-aos-easing="ease-out-cubic" 
+                            data-aos-delay="1000"
+                        >
                             <SocialLinks />
                         </div>
                     </div>
 
                     {/* RIGHT */}
-                    <div data-aos="zoom-in" data-aos-delay="300" className="relative flex justify-center items-center">
+                    <div 
+                        data-aos="zoom-in" 
+                        data-aos-duration="1500" 
+                        data-aos-easing="ease-out-cubic" 
+                        data-aos-delay="300" 
+                        className="relative flex justify-center items-center"
+                    >
                         <div className="absolute w-[250px] md:w-[450px] h-[250px] md:h-[450px] bg-purple-600/20 rounded-full blur-[100px] animate-pulse"></div>
                         <Orb />
                     </div>

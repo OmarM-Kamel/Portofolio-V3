@@ -8,7 +8,7 @@ const Navbar = () => {
     const [isVisible, setIsVisible] = useState(true);
     const [lastScrollY, setLastScrollY] = useState(0);
 
-    const navLinks = ["Home", "About", "Portofolio", "Contact"];
+    const navLinks = ["Home", "About", "Portofolio", "Contact", "News"];
 
     useEffect(() => {
         const handleScroll = () => {
@@ -64,7 +64,7 @@ const Navbar = () => {
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: -120, opacity: 0 }}
                     transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                    className="fixed top-6 left-0 right-0 mx-auto w-[95%] max-w-6xl z-[9999] bg-[#030014]/50 rounded-2xl"
+                    className="fixed top-6 left-0 right-0 mx-auto w-[95%] max-w-7xl z-[9999] bg-[#030014]/50 rounded-2xl"
                 >
                     <div className="relative flex items-center justify-between px-4 py-2 rounded-2xl border border-purple-500/30  backdrop-blur-2xl shadow-[0_10px_40px_rgba(0,0,0,0.8)]">
 
