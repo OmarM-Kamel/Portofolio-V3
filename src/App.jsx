@@ -15,7 +15,6 @@ import Portfolio from "./pages/Portofolio";
 import CommentSection from "./Components/Comment";
 import ProjectDetails from "./Components/ProjectDetails";
 import Timeline from "./pages/timeline";
-import SocialSection from "./pages/Social&Posts";
 
 function App() {
   const [showWelcome, setShowWelcome] = useState(() => {
@@ -96,7 +95,6 @@ function App() {
                         <About />
                         <Portfolio />
                         <Timeline />
-                        <SocialSection />
                         <CommentSection />
                       </>
                     }
