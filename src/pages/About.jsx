@@ -238,7 +238,7 @@ const AboutPage = () => {
             icon: Globe,
             borderColor: "from-[#a855f7] to-[#6366f1]",
             color: "from-[#a855f7] to-[#6366f1]",
-            value: YearExperience,
+            value: 6,
             label: "Years of Experience",
             description: "Continuous learning journey",
             animation: "fade-left",
