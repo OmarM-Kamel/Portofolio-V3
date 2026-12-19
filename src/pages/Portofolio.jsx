@@ -108,6 +108,13 @@ const certificates = [
         image: "Ai.png",
         link: "#"
     },
+    {
+        id: 8,
+        title: "Ai & Data Analysis",
+        issuer: "ISchool",
+        image: "Cirtificate2.jpeg",
+        link: "#"
+    },
 ];
 
 const allTech = [
