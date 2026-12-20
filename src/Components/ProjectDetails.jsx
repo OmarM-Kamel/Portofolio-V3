@@ -167,7 +167,7 @@ const projects = [
     {
         id: 4,
         title: "Crop-Care Ai",
-        image: "Screenshot (186).png",
+        image: "CropCareAi.png",
         desc: "An advanced AgTech solution leveraging Convolutional Neural Networks to revolutionize precision agriculture. By processing biological data through sophisticated diagnostic models, this platform empowers sustainable farming practices with predictive analytics.",
         tech: ["React", "Tailwind CSS", "Node", "Dashboards"],
         stats: { techCount: 4, featuresCount: 4 },
@@ -332,23 +332,24 @@ const ProjectDetails = () => {
                     {/* Left */}
                     <div className="lg:col-span-5 animate-slideInLeft">
 
-                        <div className="flex items-center gap-3 mb-7">
+                        {/* <div className="flex items-center gap-3 mb-7">
                             <div className="w-20 h-[3px] rounded-full bg-gradient-to-r from-purple-500 via-fuchsia-400 to-pink-500 shadow-[0_0_15px_rgba(168,85,247,0.9)]" />
                             <div className="w-2 h-2 rounded-full bg-pink-400 shadow-[0_0_15px_rgba(236,72,153,1)] animate-pulse" />
                             <span className="ml-1 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-400/20 text-[10px] uppercase tracking-[0.2em] text-purple-300 font-semibold">
                                 <SVGIcon.Sparkles />
                                 Featured Work
                             </span>
-                        </div>
+                        </div> */}
 
                         <div className="relative mt-2">
-                            <h1 className="text-5xl sm:text-6xl xl:text-7xl font-black tracking-normal leading-[0.95] text-white drop-shadow-[0_0_25px_rgba(255,255,255,0.08)]">
-                                <span>{firstTitle}</span>{" "}
-                                <span className="bg-gradient-to-r from-purple-300 via-fuchsia-500 to-violet-600 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(168,85,247,0.3)]">
-                                    {remainingTitle}
-                                </span>
+                            <h1 className="text-5xl sm:text-6xl xl:text-7xl font-bold tracking-tight leading-[1.08] text-zinc-50">
+                            <span className="bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">
+                                {firstTitle}
+                            </span>{" "}
+                            <span className="bg-gradient-to-r from-indigo-600 via-violet-600 to-indigo-500 bg-clip-text text-transparent">
+                                {remainingTitle}
+                            </span>
                             </h1>
-
                             <div className="absolute -inset-x-5 -inset-y-5 -z-10 bg-purple-600/15 blur-3xl opacity-50 pointer-events-none" />
                         </div>
 

@@ -4,4 +4,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://moro933978.github.io/Portofolio-V3/sitemap.xml
+Sitemap: https://omarm-kamel.github.io/Portofolio-V3/sitemap.xml

@@ -34,7 +34,7 @@ const projects = [
     {
         id: 4,
         title: "Crop Care Ai",
-        image: "Screenshot (186).png",
+        image: "CropCareAi.png",
         desc: "A platform dedicated to revolutionizing agriculture and simplifying farming for everyone.",
         liveLink: "https://moro933978.github.io/Crop-Care-Ai/",
         detailsLink: "#/project/4"
