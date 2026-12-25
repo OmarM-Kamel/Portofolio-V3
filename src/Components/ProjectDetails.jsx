@@ -117,7 +117,7 @@ const SVGIcon = {
 const projects = [
     {
         id: 1,
-        title: "Premium Web Bus",
+        title: "Premium Web Link",
         image: "Screenshot (192).png",
         desc: "An ultra-premium, production-ready system feature ecosystem designed for next-generation SaaS platforms and modern digital products. The goal was to transform traditional, static About and Features sections into an immersive, highly interactive visual experience that balances minimalist aesthetics with cutting-edge front-end performance.",
         tech: ["React.js", "Tailwind CSS", "Framer Motion", "Firebase", "Aos"],
@@ -128,8 +128,8 @@ const projects = [
             "Watch Football News And Streams.",
             "Immersive Cinematic Interactions.",
         ],
-        liveLink: "#",
-        githubLink: "https://github.com/Moro933978",
+        liveLink: "https://webdock.vercel.app/",
+        githubLink: "#",
     },
 
     {
@@ -144,8 +144,8 @@ const projects = [
             "One-Click Smart Download: Automatically captures the generated canvas element.",
             "Glassmorphic Card Design: Features a premium frosted-glass interface.",
         ],
-        liveLink: "https://moro933978.github.io/QR-Code/",
-        githubLink: "https://github.com/Moro933978/QR-Code",
+        liveLink: "https://omarm-kamel.github.io/QR-Code/",
+        githubLink: "https://github.com/OmarM-Kamel/QR-Code",
     },
 
     {
@@ -160,8 +160,8 @@ const projects = [
             "Company Metrics & Brand Story.",
             "Technology Partner Strip: Displays trusted hardware and networking partner logos (Lenovo, Acer, Asus, Cisco, MikroTik, and TP-Link).",
         ],
-        liveLink: "https://moro933978.github.io/AI_IT-Solution/",
-        githubLink: "https://github.com/Moro933978",
+        liveLink: "https://omarm-kamel.github.io/AI_IT-Solution/",
+        githubLink: "https://github.com/OmarM-Kamel/AI_IT-Solution",
     },
 
     {
@@ -177,8 +177,8 @@ const projects = [
             "Helps Farmers Grow Better.",
             "Soil Protection For Plants.",
         ],
-        liveLink: "https://moro933978.github.io/Crop-Care-Ai/",
-        githubLink: "https://github.com/Moro933978/Crop-Care-Ai",
+        liveLink: "https://omarm-kamel.github.io/Crop-Care-Ai/",
+        githubLink: "https://github.com/OmarM-Kamel/Crop-Care-Ai",
     },
 
     {
@@ -195,8 +195,8 @@ const projects = [
             "Simple Output.",
             "Early Prototype.",
         ],
-        liveLink: "#",
-        githubLink: "https://github.com/Moro933978",
+        liveLink: "https://colab.research.google.com/drive/1xJKbtKCb3ovfxXJqGfRY-BmY_t53RFu7?usp=sharing",
+        githubLink: "https://github.com/OmarM-Kamel/crop-care-ai-app",
     },
 
     {

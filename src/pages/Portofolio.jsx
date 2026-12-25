@@ -9,10 +9,10 @@ import "aos/dist/aos.css";
 const projects = [
     {
         id: 1,
-        title: "Premium Web Bus",
+        title: "Premium Web Link",
         image: "Screenshot (192).png",
         desc: "Developed an ultra-premium, system feature section designed for next-gen SaaS platforms.",
-        liveLink: "#",
+        liveLink: "https://webdock.vercel.app/",
         detailsLink: "#/project/1"
     },
     {
@@ -20,7 +20,7 @@ const projects = [
         title: "QR Code Generator",
         image: "QRCode.png",
         desc: "An elegant, glassmorphic web app that instantly converts text or URLs into QR codes, featuring quick downloading and native sharing.",
-        liveLink: "https://moro933978.github.io/QR-Code/",
+        liveLink: "https://omarm-kamel.github.io/QR-Code/",
         detailsLink: "#/project/2"
     },
     {
@@ -28,7 +28,7 @@ const projects = [
         title: "Ai Solutions",
         image: "Screenshot (34).png",
         desc: "NEXA Solution is an all-in-one IT support and digital solutions platform helping businesses and individuals solve technical challenges quickly and effectively. It offers computer and network repair, preventive IT maintenance, CCTV installation, responsive website development, IT consulting, and certified pre-owned laptops backed by 24/7 support.",
-        liveLink: "#",
+        liveLink: "https://github.com/OmarM-Kamel/AI_IT-Solution",
         detailsLink: "#/project/3"
     },
     {
@@ -36,7 +36,7 @@ const projects = [
         title: "Crop Care Ai",
         image: "CropCareAi.png",
         desc: "A platform dedicated to revolutionizing agriculture and simplifying farming for everyone.",
-        liveLink: "https://moro933978.github.io/Crop-Care-Ai/",
+        liveLink: "https://omarm-kamel.github.io/Crop-Care-Ai/",
         detailsLink: "#/project/4"
     },
     {
@@ -44,7 +44,7 @@ const projects = [
         title: "Crop-Care With Py",
         image: "MVP.png",
         desc: "A Early Prototype MVP For Crop Care AI With Python",
-        liveLink: "#",
+        liveLink: "https://colab.research.google.com/drive/1xJKbtKCb3ovfxXJqGfRY-BmY_t53RFu7?usp=sharing",
         detailsLink: "#/project/5"
     },
 

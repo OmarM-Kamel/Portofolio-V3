@@ -28,7 +28,7 @@ const SocialLinks = () => {
     const socials = [
         {
             Icon: GithubIcon,
-            url: "https://github.com/Moro933978",
+            url: "https://github.com/OmarM-Kamel",
             label: "GitHub",
             gradient: "from-purple-600/30 via-violet-500/15 to-fuchsia-500/25",
             glow: "hover:shadow-[0_0_40px_rgba(168,85,247,0.65)]",

@@ -321,7 +321,7 @@ const AboutPage = () => {
 
                         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-4 lg:px-0 w-full">
 
-                            <a href="https://drive.google.com/file/d/1WdJFwEAGKjZyJZgR0SioJNiQQwW1YZTt/view?usp=sharing" className="w-full lg:w-auto">
+                            <a href="https://drive.google.com/file/d/1D70LYrHQMjmjWydqKA_Zb3ubTnW77KqK/view?usp=sharing" className="w-full lg:w-auto">
 
                                 <button className="group relative w-full lg:w-auto rounded-xl p-[1.5px] overflow-hidden cursor-pointer transition-all duration-500 hover:scale-[1.03]" data-aos="fade-up" data-aos-duration="800">
 

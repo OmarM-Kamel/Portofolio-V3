@@ -108,8 +108,8 @@ const DigitalBadge = ({ label = "Get In Touch" }) => {
 const SOCIAL_LINKS = [
   {
     name: "GitHub",
-    handle: "@Moro933978",
-    url: "https://github.com/Moro933978",
+    handle: "@OmarM-Kamel",
+    url: "https://github.com/OmarM-Kamel",
     cardStyle:
       "from-slate-800/70 via-slate-900/75 to-slate-950/90 hover:from-slate-800/85 hover:via-slate-900/85 hover:shadow-[0_18px_38px_-12px_rgba(255,255,255,0.16)]",
     iconBoxStyle:
