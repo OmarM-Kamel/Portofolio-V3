@@ -117,7 +117,7 @@ const SVGIcon = {
 const projects = [
     {
         id: 1,
-        title: "Premium Web Link",
+        title: "Premium Web Dock",
         image: "Screenshot (192).png",
         desc: "An ultra-premium, production-ready system feature ecosystem designed for next-generation SaaS platforms and modern digital products. The goal was to transform traditional, static About and Features sections into an immersive, highly interactive visual experience that balances minimalist aesthetics with cutting-edge front-end performance.",
         tech: ["React.js", "Tailwind CSS", "Framer Motion", "Firebase", "Aos"],

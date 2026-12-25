@@ -9,7 +9,7 @@ import "aos/dist/aos.css";
 const projects = [
     {
         id: 1,
-        title: "Premium Web Link",
+        title: "Premium Web Dock",
         image: "Screenshot (192).png",
         desc: "Developed an ultra-premium, system feature section designed for next-gen SaaS platforms.",
         liveLink: "https://webdock.vercel.app/",
