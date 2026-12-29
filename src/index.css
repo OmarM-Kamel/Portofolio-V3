@@ -323,3 +323,123 @@ html {
     hover:border-purple-500/25;
   }
 }
+
+/* Subtle white -> soft pink -> light white gradient for OMAR */
+.logo-omar-text {
+    background: linear-gradient(100deg, #ffffff 0%, #fce7f3 38%, #f472b6 70%, #f5f3ff 100%);
+    background-size: 180% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: background-position 0.5s ease;
+}
+.logo-frame:hover .logo-omar-text {
+    background-position: 100% 50%;
+}
+
+/* Small underline under OMAR on hover */
+.logo-underline {
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    opacity: 0;
+}
+.logo-frame:hover .logo-underline {
+    transform: scaleX(1);
+    opacity: 1;
+}
+
+/* Corner brackets expand & shift to pink/purple on hover */
+.logo-bracket {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease;
+}
+.logo-frame:hover .logo-bracket-tl {
+    transform: translate(-2px, -2px);
+    border-color: #f472b6;
+    box-shadow: -2px -2px 8px rgba(244, 114, 182, 0.55);
+}
+.logo-frame:hover .logo-bracket-tr {
+    transform: translate(2px, -2px);
+    border-color: #a855f7;
+    box-shadow: 2px -2px 8px rgba(168, 85, 247, 0.55);
+}
+.logo-frame:hover .logo-bracket-bl {
+    transform: translate(-2px, 2px);
+    border-color: #a855f7;
+    box-shadow: -2px 2px 8px rgba(168, 85, 247, 0.55);
+}
+.logo-frame:hover .logo-bracket-br {
+    transform: translate(2px, 2px);
+    border-color: #f472b6;
+    box-shadow: 2px 2px 8px rgba(244, 114, 182, 0.55);
+}
+
+.logo-tag-left,
+.logo-tag-right {
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s ease, text-shadow 0.3s ease;
+}
+.logo-frame:hover .logo-tag-left {
+    transform: translateX(-2px);
+    color: #f472b6;
+    text-shadow: 0 0 10px rgba(244, 114, 182, 0.8);
+}
+.logo-frame:hover .logo-tag-right {
+    transform: translateX(2px);
+    color: #c084fc;
+    text-shadow: 0 0 10px rgba(192, 132, 252, 0.8);
+}
+
+/* =================================
+   PREMIUM DEEP PURPLE BUTTONS
+================================= */
+
+/* Live Demo - Deep Purple */
+.live-purple-btn {
+    background: linear-gradient(
+        115deg,
+        #6d28d9 0%,
+        #7025bd 55%,
+        #7e22ce 100%
+    );
+
+    /* border: 1px solid rgba(167, 139, 250, 0.22); */
+
+    box-shadow:
+        0 5px 16px rgba(91, 33, 182, 0.20),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.live-purple-btn:hover {
+    background: linear-gradient(
+        115deg,
+        #7c3aed 0%,
+        #7e22ce 55%,
+        #6d28d9 100%
+    );
+
+    box-shadow:
+        0 7px 22px rgba(109, 40, 217, 0.28),
+        0 0 14px rgba(126, 34, 206, 0.10);
+}
+
+
+/* GitHub - Deep Dark Purple */
+.github-purple-btn {
+    background: #0d0918;
+
+    border: 1px solid rgba(124, 58, 237, 0.30);
+
+    box-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.20),
+        inset 0 1px 0 rgba(139, 92, 246, 0.025);
+}
+
+.github-purple-btn:hover {
+    background: #171025;
+
+    border-color: rgba(139, 92, 246, 0.50);
+
+    box-shadow:
+        0 6px 20px rgba(109, 40, 217, 0.14),
+        inset 0 0 12px rgba(139, 92, 246, 0.035);
+}
