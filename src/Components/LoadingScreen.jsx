@@ -57,8 +57,8 @@ const socialContainerVariants = {
     hidden: {},
     visible: {
         transition: {
-            staggerChildren: 0.16,
-            delayChildren: 2.25
+            staggerChildren: 0.1,
+            delayChildren: 2.1
         }
     }
 };
@@ -66,19 +66,36 @@ const socialContainerVariants = {
 const socialItemVariants = {
     hidden: {
         opacity: 0,
-        scale: 0.55,
-        rotateY: -40,
-        filter: "blur(6px)"
+        y: 26,
+        scale: 0.9,
+        filter: "blur(10px)"
+    },
+    visible: {
+        opacity: 1,
+        y: 0,
+        scale: 1,
+        filter: "blur(0px)",
+        transition: {
+            duration: 0.75,
+            ease: [0.16, 1, 0.3, 1]
+        }
+    }
+};
+
+const socialIconVariants = {
+    hidden: {
+        opacity: 0,
+        scale: 0.65,
+        y: 6
     },
     visible: {
         opacity: 1,
         scale: 1,
-        rotateY: 0,
-        filter: "blur(0px)",
+        y: 0,
         transition: {
-            type: "spring",
-            stiffness: 220,
-            damping: 18
+            duration: 0.55,
+            delay: 0.12,
+            ease: [0.16, 1, 0.3, 1]
         }
     }
 };
@@ -429,11 +446,13 @@ const Loader = () => {
                             aria-label={social.label}
                             variants={socialItemVariants}
                             whileHover={{
-                                y: -7,
-                                scale: 1.07
+                                y: -6,
+                                scale: 1.06,
+                                transition: { duration: 0.28, ease: [0.16, 1, 0.3, 1] }
                             }}
                             whileTap={{
-                                scale: 0.94
+                                scale: 0.94,
+                                transition: { duration: 0.12 }
                             }}
                             className="
                                 group
@@ -450,7 +469,7 @@ const Loader = () => {
                                 shadow-[0_12px_35px_rgba(0,0,0,0.35)]
                                 hover:shadow-[0_18px_50px_rgba(76,29,149,0.28)]
                                 hover:border-purple-400/30
-                                transition-all
+                                transition-[box-shadow,border-color]
                                 duration-500
                             "
                         >
@@ -504,17 +523,18 @@ const Loader = () => {
                             />
 
                             {/* ICON */}
-                            <div
+                            <motion.div
+                                variants={socialIconVariants}
                                 className="
                                     relative z-20 w-full h-full flex items-center justify-center
                                     text-purple-300 group-hover:text-white
                                     drop-shadow-[0_0_5px_rgba(139,92,246,0.25)]
                                     group-hover:drop-shadow-[0_0_14px_rgba(139,92,246,0.75)]
-                                    transition-all duration-500
+                                    transition-[color,filter] duration-500
                                 "
                             >
                                 <Icon />
-                            </div>
+                            </motion.div>
 
                             {/* PREMIUM BOTTOM ACCENT */}
                             <div
