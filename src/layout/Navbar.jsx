@@ -170,7 +170,7 @@ const Navbar = () => {
                                 <span className="logo-bracket logo-bracket-bl pointer-events-none absolute bottom-0 left-0 w-2 h-2 border-b-[1.5px] border-l-[1.5px] border-[#22d3ee]/70" />
                                 <span className="logo-bracket logo-bracket-br pointer-events-none absolute bottom-0 right-0 w-2 h-2 border-b-[1.5px] border-r-[1.5px] border-[#22d3ee]/70" />
 
-                                <span className="nav-font-mono flex items-center text-[15px] sm:text-[17px] font-semibold tracking-[0.12em] leading-none">
+                                <span className="nav-font-mono flex items-center text-[15px] sm:text-[15px] font-semibold tracking-[0.12em] leading-none">
                                     <span className="logo-tag-left text-[#22d3ee] mr-0.5">&lt;</span>
                                     <span className="relative inline-block">
                                         <span className="logo-omar-text uppercase">OMAR</span>

@@ -190,7 +190,7 @@ const projects = [
         title: "Content Creator",
         image: "cont-creator.jpeg",
         desc: "Techook Studio is a next-gen AI content studio built in a sleek dark workspace for creators looking to make scroll-stopping content. It brings essential creative tools together in one place—letting users generate hooks, design engaging stories, and organize content plans in a few clicks—alongside AI chatbots, studio workflows, documentation, and a free get-started experience with no credit card required.",
-        tech: ["Vite", "React", "Tailwind", "Express", "Node"],
+        tech: ["Vite", "React", "Tailwind", "Express", "Node", "LLM Models", "Firebase",],
         features: [
             "Idea-Generator.",
             "Content-Generator.",
@@ -357,6 +357,304 @@ const ProjectPreviewFallback = ({ project }) => (
         </div>
     </div>
 );
+
+/* Ultra-detailed layered SVG icons with specular highlights and depth gradients */
+const CustomTechSVGs = {
+    framer: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="fmTopPro" x1="12" y1="6" x2="52" y2="26" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FF71B8" />
+                    <stop offset="48%" stopColor="#F43F9E" />
+                    <stop offset="100%" stopColor="#C026D3" />
+                </linearGradient>
+                <linearGradient id="fmMidPro" x1="12" y1="22" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#D8B4FE" />
+                    <stop offset="42%" stopColor="#A855F7" />
+                    <stop offset="100%" stopColor="#6D28D9" />
+                </linearGradient>
+                <linearGradient id="fmBotPro" x1="12" y1="40" x2="34" y2="59" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#38BDF8" />
+                    <stop offset="50%" stopColor="#6366F1" />
+                    <stop offset="100%" stopColor="#4338CA" />
+                </linearGradient>
+                <linearGradient id="fmEdgeGloss" x1="12" y1="6" x2="52" y2="6" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.65" />
+                    <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0.1" />
+                </linearGradient>
+                <filter id="fmShadow" x="-15%" y="-15%" width="130%" height="135%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="2.5" floodColor="#A855F7" floodOpacity="0.35" />
+                </filter>
+            </defs>
+            <g filter="url(#fmShadow)">
+                <path d="M13 6h38v17.5H32L13 6Z" fill="url(#fmTopPro)" />
+                <path d="M13 6h38v2.2H15.4L13 6Z" fill="url(#fmEdgeGloss)" />
+                <path d="M13 23.5h19L51 41H13V23.5Z" fill="url(#fmMidPro)" />
+                <path d="M13 23.5h19v1.8H13v-1.8Z" fill="#FFFFFF" fillOpacity="0.32" />
+                <path d="M13 41h19v17.5L13 41Z" fill="url(#fmBotPro)" />
+                <path d="M13 41h19v1.8H14.8L13 41Z" fill="#FFFFFF" fillOpacity="0.28" />
+            </g>
+            {/* Subtle fold line highlight */}
+            <path d="M13 23.5 32 23.5 51 41" stroke="#FFFFFF" strokeOpacity="0.18" strokeWidth="0.9" />
+        </svg>
+    ),
+    vite: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="viteShellPro" x1="7" y1="8" x2="54" y2="57" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#41D1FF" />
+                    <stop offset="46%" stopColor="#646CFF" />
+                    <stop offset="100%" stopColor="#BD34FE" />
+                </linearGradient>
+                <linearGradient id="viteInnerDepth" x1="32" y1="14" x2="32" y2="55" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.22" />
+                    <stop offset="55%" stopColor="#FFFFFF" stopOpacity="0" />
+                    <stop offset="100%" stopColor="#1E1B4B" stopOpacity="0.35" />
+                </linearGradient>
+                <linearGradient id="viteBoltPro" x1="25" y1="5" x2="40" y2="48" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFF7B2" />
+                    <stop offset="35%" stopColor="#FFEA4A" />
+                    <stop offset="72%" stopColor="#FFB800" />
+                    <stop offset="100%" stopColor="#FF8A00" />
+                </linearGradient>
+                <filter id="viteGlow" x="-20%" y="-20%" width="140%" height="145%">
+                    <feDropShadow dx="0" dy="2" stdDeviation="2.6" floodColor="#FACC15" floodOpacity="0.45" />
+                </filter>
+            </defs>
+            <path d="M56.8 13.4 33.6 55.2c-.7 1.3-2.5 1.3-3.2 0L7.2 13.4c-.7-1.4.4-3 1.9-2.7l22.2 4c.4.1.9.1 1.4 0l22.2-4c1.5-.3 2.6 1.3 1.9 2.7Z" fill="url(#viteShellPro)" />
+            <path d="M56.8 13.4 33.6 55.2c-.7 1.3-2.5 1.3-3.2 0L7.2 13.4c-.7-1.4.4-3 1.9-2.7l22.2 4c.4.1.9.1 1.4 0l22.2-4c1.5-.3 2.6 1.3 1.9 2.7Z" fill="url(#viteInnerDepth)" />
+            <path d="M8.8 12.6 31.3 16.6c.4.1 1 .1 1.4 0l22.5-4" stroke="#FFFFFF" strokeOpacity="0.35" strokeWidth="1" strokeLinecap="round" />
+            <g filter="url(#viteGlow)">
+                <path d="M44.2 5.4 28.1 8.6c-.5.1-.8.5-.9 1l-.9 15.1c0 .7.6 1.3 1.3 1.1l4.5-1c.6-.1 1.2.4 1.1 1l-1.4 6.6c-.1.7.5 1.3 1.2 1.1l2.8-.9c.6-.2 1.2.4 1.1 1l-2.1 10.2c-.1.8.9 1.2 1.4.5l15.1-29.2c.3-.6-.2-1.4-.9-1.2l-5.3 1c-.6.1-1.2-.4-1-1l2.8-8.2c.2-.8-.5-1.6-1.3-1.4h-1.4Z" fill="url(#viteBoltPro)" />
+                <path d="M43.2 7.2 29.4 10l-.6 12.2" stroke="#FFFFFF" strokeOpacity="0.55" strokeWidth="0.9" strokeLinecap="round" />
+            </g>
+        </svg>
+    ),
+    aos: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="aosHalo" x1="10" y1="6" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#F0ABFC" />
+                    <stop offset="48%" stopColor="#A855F7" />
+                    <stop offset="100%" stopColor="#38BDF8" />
+                </linearGradient>
+                <linearGradient id="aosMid" x1="16" y1="22" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#C4B5FD" />
+                    <stop offset="60%" stopColor="#818CF8" stopOpacity="0.8" />
+                    <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.2" />
+                </linearGradient>
+                <linearGradient id="aosBase" x1="22" y1="38" x2="42" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#A855F7" stopOpacity="0.65" />
+                    <stop offset="100%" stopColor="#6366F1" stopOpacity="0.1" />
+                </linearGradient>
+                <filter id="aosGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="0" stdDeviation="2.5" floodColor="#C084FC" floodOpacity="0.55" />
+                </filter>
+            </defs>
+            <g filter="url(#aosGlow)">
+                <path d="M10.5 39 32 10.5 53.5 39" stroke="url(#aosHalo)" strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M18 47.5 32 28.5 46 47.5" stroke="url(#aosMid)" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M24.5 54 32 44 39.5 54" stroke="url(#aosBase)" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+            </g>
+            {/* Peak specular node */}
+            <circle cx="32" cy="10.5" r="4.2" fill="#FFFFFF" />
+            <circle cx="32" cy="10.5" r="7" stroke="#E879F9" strokeOpacity="0.45" strokeWidth="1" />
+            <circle cx="32" cy="54" r="2.6" fill="#38BDF8" />
+        </svg>
+    ),
+    express: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="exOuterRing" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFFFFF" />
+                    <stop offset="45%" stopColor="#CBD5E1" />
+                    <stop offset="100%" stopColor="#475569" />
+                </linearGradient>
+                <radialGradient id="exCore" cx="50%" cy="35%" r="60%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.16" />
+                    <stop offset="70%" stopColor="#334155" stopOpacity="0.22" />
+                    <stop offset="100%" stopColor="#0F172A" stopOpacity="0.05" />
+                </radialGradient>
+                <linearGradient id="exText" x1="16" y1="22" x2="48" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFFFFF" />
+                    <stop offset="100%" stopColor="#CBD5E1" />
+                </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="25" fill="url(#exCore)" stroke="url(#exOuterRing)" strokeWidth="2.4" />
+            <circle cx="32" cy="32" r="20.2" stroke="#FFFFFF" strokeOpacity="0.2" strokeWidth="1" strokeDasharray="3.5 4.5" />
+            <path d="M16.4 32.1c0-5.4 3.4-8.8 7.9-8.8 4.4 0 7.2 3.2 7.2 8v1.8H19.9c.3 3 2.2 4.8 5.2 4.8 1.9 0 3.5-.7 4.7-1.9l1.6 2.2c-1.6 1.6-3.9 2.4-6.5 2.4-5.1 0-8.5-3.4-8.5-8.5Zm11.7-1c-.1-2.9-1.5-5-3.9-5-2.3 0-3.9 1.9-4.3 5h8.2Z" fill="url(#exText)" />
+            <path d="M34.8 24h3.9l3.7 5.7 3.7-5.7h3.7l-5.4 8.2 5.9 8h-3.8l-4.2-6-4.2 6h-3.7l5.8-8-5.4-8.2Z" fill="url(#exText)" />
+        </svg>
+    ),
+    genai: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="llmMetalA" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#FFFFFF" />
+                    <stop offset="48%" stopColor="#CBD5E1" />
+                    <stop offset="100%" stopColor="#64748B" />
+                </linearGradient>
+                <linearGradient id="llmTeal" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#5EEAD4" />
+                    <stop offset="48%" stopColor="#14B8A6" />
+                    <stop offset="100%" stopColor="#0284C7" />
+                </linearGradient>
+                <linearGradient id="llmTealSoft" x1="52" y1="12" x2="12" y2="52" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#34D399" stopOpacity="0.95" />
+                    <stop offset="100%" stopColor="#0EA5E9" stopOpacity="0.35" />
+                </linearGradient>
+                <radialGradient id="llmCoreDepth" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stopColor="#2DD4BF" stopOpacity="0.28" />
+                    <stop offset="65%" stopColor="#0F766E" stopOpacity="0.08" />
+                    <stop offset="100%" stopColor="#0F172A" stopOpacity="0" />
+                </radialGradient>
+                <filter id="llmCrispGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="0" stdDeviation="2" floodColor="#14B8A6" floodOpacity="0.45" />
+                </filter>
+            </defs>
+            {/* Subtle ambient depth */}
+            <circle cx="32" cy="32" r="24" fill="url(#llmCoreDepth)" />
+            {/* Architectural outer hex frame */}
+            <path
+                d="M32 7 53.6 19.5v25L32 57 10.4 44.5v-25L32 7Z"
+                stroke="url(#llmMetalA)"
+                strokeWidth="1.6"
+                strokeOpacity="0.55"
+                strokeLinejoin="round"
+            />
+            {/* Interwoven neural / transformer blossom geometry */}
+            <g filter="url(#llmCrispGlow)">
+                <path
+                    d="M32 14.5c5.8 0 10.5 4.7 10.5 10.5 0 3.7-1.9 6.9-4.8 8.8l-5.7 3.7-5.7-3.7c-2.9-1.9-4.8-5.1-4.8-8.8 0-5.8 4.7-10.5 10.5-10.5Z"
+                    stroke="url(#llmTeal)"
+                    strokeWidth="2.1"
+                    strokeLinejoin="round"
+                />
+                <path
+                    d="M47.2 40.8c-2.9 5-9.3 6.7-14.3 3.8-3.2-1.8-5.1-5.1-5.2-8.6V29l6.1-3.1c3.1-1.5 6.8-1.5 9.9.3 5 2.9 6.7 9.3 3.5 14.6Z"
+                    stroke="url(#llmMetalA)"
+                    strokeWidth="2"
+                    strokeOpacity="0.92"
+                    strokeLinejoin="round"
+                />
+                <path
+                    d="M16.8 40.8c-3.2-5.3-1.5-11.7 3.5-14.6 3.1-1.8 6.8-1.8 9.9-.3L36.3 29v7c-.1 3.5-2 6.8-5.2 8.6-5 2.9-11.4 1.2-14.3-3.8Z"
+                    stroke="url(#llmTealSoft)"
+                    strokeWidth="2"
+                    strokeLinejoin="round"
+                />
+            </g>
+            {/* Central precision aperture */}
+            <path d="M32 25.5 37.6 28.8v6.4L32 38.5l-5.6-3.3v-6.4L32 25.5Z" fill="#0F172A" stroke="url(#llmMetalA)" strokeWidth="1.5" strokeLinejoin="round" />
+            <circle cx="32" cy="32" r="2.6" fill="#5EEAD4" />
+            {/* Vertex intelligence nodes */}
+            <circle cx="32" cy="7" r="2" fill="#FFFFFF" />
+            <circle cx="53.6" cy="44.5" r="2" fill="#2DD4BF" />
+            <circle cx="10.4" cy="44.5" r="2" fill="#38BDF8" />
+        </svg>
+    ),
+    dashboards: (
+        <svg viewBox="0 0 64 64" className="w-12 h-12 sm:w-14 sm:h-14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="dashTile1" x1="7" y1="7" x2="29" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#C084FC" />
+                    <stop offset="55%" stopColor="#8B5CF6" />
+                    <stop offset="100%" stopColor="#4F46E5" />
+                </linearGradient>
+                <linearGradient id="dashTile2" x1="34" y1="7" x2="57" y2="25" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#67E8F9" />
+                    <stop offset="55%" stopColor="#06B6D4" />
+                    <stop offset="100%" stopColor="#2563EB" />
+                </linearGradient>
+                <linearGradient id="dashTile3" x1="34" y1="29" x2="57" y2="57" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#F9A8D4" />
+                    <stop offset="50%" stopColor="#EC4899" />
+                    <stop offset="100%" stopColor="#9333EA" />
+                </linearGradient>
+                <linearGradient id="dashTile4" x1="7" y1="40" x2="29" y2="57" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#A78BFA" />
+                    <stop offset="100%" stopColor="#38BDF8" />
+                </linearGradient>
+                <filter id="dashDepth" x="-12%" y="-12%" width="124%" height="130%">
+                    <feDropShadow dx="0" dy="2.5" stdDeviation="2" floodColor="#0F172A" floodOpacity="0.45" />
+                </filter>
+            </defs>
+            <g filter="url(#dashDepth)">
+                <rect x="7" y="7" width="22" height="29" rx="5.5" fill="url(#dashTile1)" />
+                <rect x="35" y="7" width="22" height="18" rx="5.5" fill="url(#dashTile2)" />
+                <rect x="35" y="30" width="22" height="27" rx="5.5" fill="url(#dashTile3)" />
+                <rect x="7" y="41" width="22" height="16" rx="5.5" fill="url(#dashTile4)" />
+            </g>
+            {/* Top specular rims */}
+            <path d="M12.5 8.5h11M40.5 8.5h11M40.5 31.5h11M12.5 42.5h11" stroke="#FFFFFF" strokeOpacity="0.45" strokeWidth="1.2" strokeLinecap="round" />
+            {/* Bar chart micro-detail */}
+            <rect x="11.5" y="21" width="3" height="9.5" rx="1.5" fill="#FFFFFF" fillOpacity="0.88" />
+            <rect x="16.5" y="15" width="3" height="15.5" rx="1.5" fill="#FFFFFF" />
+            <rect x="21.5" y="18.5" width="3" height="12" rx="1.5" fill="#FFFFFF" fillOpacity="0.8" />
+            {/* Trend line micro-detail */}
+            <path d="M40 49.5 44.5 43l4 3.2L52.5 38" stroke="#FFFFFF" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="52.5" cy="38" r="2" fill="#FFFFFF" />
+            {/* KPI dots micro-detail */}
+            <circle cx="42" cy="16" r="2.8" fill="#FFFFFF" fillOpacity="0.92" />
+            <rect x="47" y="14.5" width="6" height="3" rx="1.5" fill="#FFFFFF" fillOpacity="0.7" />
+            <rect x="12" y="47.5" width="12" height="3" rx="1.5" fill="#FFFFFF" fillOpacity="0.85" />
+        </svg>
+    ),
+};
+
+/* Maps technologies to relative public assets (no leading slash) or custom SVGs */
+const getTechAsset = (techName) => {
+    const key = String(techName || "").toLowerCase().trim();
+    if (key.includes("react")) {
+        return { src: "reactjs.svg", alt: "React", glow: "rgba(97,218,251,0.52)", bar: "from-transparent via-cyan-400 to-transparent" };
+    }
+    if (key.includes("tailwind")) {
+        return { src: "tailwind.svg", alt: "Tailwind CSS", glow: "rgba(56,189,248,0.52)", bar: "from-transparent via-sky-400 to-transparent" };
+    }
+    if (key.includes("firebase")) {
+        return { src: "firebase.svg", alt: "Firebase", glow: "rgba(255,202,40,0.48)", bar: "from-transparent via-amber-400 to-transparent" };
+    }
+    if (key.includes("html")) {
+        return { src: "html.svg", alt: "HTML", glow: "rgba(227,79,38,0.5)", bar: "from-transparent via-orange-400 to-transparent" };
+    }
+    if (key.includes("css")) {
+        return { src: "css.svg", alt: "CSS", glow: "rgba(59,130,246,0.52)", bar: "from-transparent via-blue-400 to-transparent" };
+    }
+    if (key.includes("javascript") || key === "js") {
+        return { src: "javascript.svg", alt: "JavaScript", glow: "rgba(247,223,30,0.46)", bar: "from-transparent via-yellow-300 to-transparent" };
+    }
+    if (key.includes("node")) {
+        return { src: "nodejs.svg", alt: "Node.js", glow: "rgba(104,211,145,0.48)", bar: "from-transparent via-emerald-400 to-transparent" };
+    }
+    if (key.includes("python") || key === "py") {
+        return { src: "python.png", alt: "Python", glow: "rgba(56,189,248,0.48)", bar: "from-transparent via-sky-400 to-transparent" };
+    }
+    if (key.includes("bootstrap")) {
+        return { src: "bootstrap.svg", alt: "Bootstrap", glow: "rgba(139,92,246,0.52)", bar: "from-transparent via-violet-400 to-transparent" };
+    }
+    if (key.includes("mui") || key.includes("material")) {
+        return { src: "MUI.svg", alt: "Material UI", glow: "rgba(56,189,248,0.48)", bar: "from-transparent via-sky-400 to-transparent" };
+    }
+    if (key.includes("framer")) {
+        return { svg: CustomTechSVGs.framer, alt: "Framer Motion", glow: "rgba(232,121,249,0.52)", bar: "from-transparent via-fuchsia-400 to-transparent" };
+    }
+    if (key.includes("vite")) {
+        return { svg: CustomTechSVGs.vite, alt: "Vite", glow: "rgba(189,52,254,0.52)", bar: "from-transparent via-purple-400 to-transparent" };
+    }
+    if (key === "aos" || key.includes("aos")) {
+        return { svg: CustomTechSVGs.aos, alt: "AOS", glow: "rgba(168,85,247,0.52)", bar: "from-transparent via-purple-400 to-transparent" };
+    }
+    if (key.includes("express")) {
+        return { svg: CustomTechSVGs.express, alt: "Express", glow: "rgba(226,232,240,0.36)", bar: "from-transparent via-slate-300 to-transparent" };
+    }
+    if (key.includes("generative") || key.includes("genai") || key.includes("llm") || key === "ai") {
+        return { svg: CustomTechSVGs.genai, alt: "LLM Models", glow: "rgba(20,184,166,0.48)", bar: "from-transparent via-teal-400 to-transparent" };
+    }
+    if (key.includes("dashboard")) {
+        return { svg: CustomTechSVGs.dashboards, alt: "Dashboards", glow: "rgba(34,211,238,0.5)", bar: "from-transparent via-cyan-400 to-transparent" };
+    }
+    return { svg: null, alt: techName, glow: "rgba(168,85,247,0.4)", bar: "from-transparent via-purple-400 to-transparent" };
+};
 
 export const ProjectDetails = ({ projectId, onBack }) => {
     const [resolvedId, setResolvedId] = useState(() => resolveProjectId(projectId));
@@ -884,37 +1182,47 @@ export const ProjectDetails = ({ projectId, onBack }) => {
                             </span>
                         </div>
 
-                        <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5">
+                        <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-8 sm:gap-y-9 pt-3 pb-1">
                             {project.tech?.map((tech, index) => {
-                                const accent = techTileAccents[index % techTileAccents.length];
+                                const asset = getTechAsset(tech);
                                 return (
                                     <div
                                         key={index}
-                                        className={`tech-tile group/tech relative min-h-[116px] sm:min-h-[128px] rounded-2xl bg-[#120e2e]/62 border border-white/[0.08] backdrop-blur-xl overflow-hidden flex flex-col items-center justify-center gap-2.5 sm:gap-3 px-3 py-4 text-center ${accent.glowHover}`}
+                                        className="group/tech relative flex flex-col items-center justify-center gap-3 text-center select-none cursor-default transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-2"
                                     >
+                                        {/* Soft brand-colored ambient aura on hover (no box behind icon) */}
                                         <span
-                                            className={`tech-sweep pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r ${accent.sweep}`}
+                                            className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-2/3 w-20 h-20 rounded-full blur-2xl opacity-0 scale-75 group-hover/tech:opacity-100 group-hover/tech:scale-110 transition-all duration-500 ease-out"
+                                            style={{ backgroundColor: asset.glow }}
                                         />
 
-                                        <span
-                                            className={`absolute top-3 right-3 w-1.5 h-1.5 rounded-full bg-white/15 transition-all duration-300 ${accent.dotHover}`}
-                                        />
-
-                                        <div
-                                            className={`w-11 h-11 rounded-xl bg-gradient-to-br ${accent.iconBg} flex items-center justify-center ${accent.iconColor} group-hover/tech:text-white group-hover/tech:scale-110 group-hover/tech:rotate-3 transition-all duration-300`}
-                                        >
-                                            <SVGIcon.Code2 />
+                                        <div className="relative z-10 flex items-center justify-center transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/tech:scale-115 group-hover/tech:rotate-2 group-hover/tech:drop-shadow-[0_10px_22px_rgba(0,0,0,0.55)]">
+                                            {asset.src ? (
+                                                <img
+                                                    src={asset.src}
+                                                    alt={asset.alt}
+                                                    loading="lazy"
+                                                    className="w-12 h-12 sm:w-14 sm:h-14 object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)]"
+                                                />
+                                            ) : asset.svg ? (
+                                                <span className="inline-flex drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)]">
+                                                    {asset.svg}
+                                                </span>
+                                            ) : (
+                                                <div className="w-12 h-12 sm:w-14 sm:h-14 flex items-center justify-center text-purple-300/85">
+                                                    <SVGIcon.Code2 />
+                                                </div>
+                                            )}
                                         </div>
 
-                                        <span className="text-xs sm:text-[13px] font-semibold tracking-wide text-slate-100 group-hover/tech:text-white leading-tight break-words w-full transition-colors duration-300">
-                                            {tech}
-                                        </span>
-
-                                        <span
-                                            className={`text-[9.5px] font-medium uppercase tracking-[0.18em] transition-colors duration-300 ${accent.tagColor}`}
-                                        >
-                                            Core 0{index + 1}
-                                        </span>
+                                        <div className="relative z-10 flex flex-col items-center gap-1.5">
+                                            <span className="text-xs sm:text-[13.5px] font-medium tracking-wide text-slate-300 group-hover/tech:text-white leading-tight break-words transition-colors duration-300">
+                                                {tech}
+                                            </span>
+                                            <span
+                                                className={`h-[1.5px] w-10 rounded-full bg-gradient-to-r ${asset.bar} scale-x-0 opacity-0 group-hover/tech:scale-x-100 group-hover/tech:opacity-100 transition-all duration-500 ease-out`}
+                                            />
+                                        </div>
                                     </div>
                                 );
                             })}
